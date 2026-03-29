@@ -1,0 +1,9 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "<set-in-local-or-azure>",
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+    "StorageConnection": "<set-in-local-or-azure>",
+    "ServiceBusConnection": "<set-in-local-or-azure>"
+  }
+}
